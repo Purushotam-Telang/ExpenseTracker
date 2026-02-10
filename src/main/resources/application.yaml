@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: ExpenseTracker
+
+  jpa:
+    show-sql: true
+    defer-datasource-initialization: true
+    hibernate:
+      ddl-auto: update
+
+    properties:
+      hibernate:
+        format_sql: true
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/ExpenseTracker?useSSL=false
+    username: PT
+    password: Purushotam
+
+  sql:
+    init:
+      mode: never
+      data-locations: classpath:data.sql
